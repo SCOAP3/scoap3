@@ -14,7 +14,7 @@ COPY ./ui ${APP_UI}
 
 RUN yarn build
 
-FROM python:3.11.3-slim-bullseye
+FROM python:3.11-slim-bookworm
 
 ARG APP_HOME=/app
 ARG APP_UI=/ui
